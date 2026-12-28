@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sharpawn.github.io/KubezumieReborn/sitemap.xml
