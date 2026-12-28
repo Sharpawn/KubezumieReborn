@@ -205,6 +205,7 @@
 
     <script>
         const bgMusic = document.getElementById('bgMusic');
+                bgMusic.volume = 0.25;
         const startMusic = () => bgMusic.play().then(() => document.removeEventListener('click', startMusic)).catch(() => {});
         startMusic();
         document.addEventListener('click', startMusic);
