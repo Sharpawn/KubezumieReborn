@@ -40,80 +40,67 @@
             box-shadow: none !important;
         }
 
-        body {
-            background: #141414 url('bg.webp') no-repeat center center fixed;
+               body {
+            background: #141414 url('bg.png') no-repeat center center fixed;
             background-size: cover;
             color: #ffffff;
             min-height: 100vh;
             display: flex;
             justify-content: center;
-            align-items: flex-start;
-            padding: 30px 15px;
+            align-items: center; /* Центрирует окно и по вертикали, если контента немного */
+            padding: 30px 20px;
         }
 
-        /* Визуально скрытый H1 для поисковиков, чтобы не ломать дизайн с логотипом */
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-
-        /* Главное окно строго из Window.png */
+        /* Широкое главное окно */
         .main-window {
             width: 100%;
-            max-width: 820px;
-            border: 16px solid transparent;
+            max-width: 1160px; /* Было 820px — теперь широко при 100% масштабе */
+            border: 20px solid transparent;
             border-image: url('Window.png') 16 fill stretch;
-            padding: 26px 24px;
+            padding: 36px 40px;
             text-align: center;
         }
 
         .header-logo {
-            max-width: 400px;
+            max-width: 520px; /* Увеличено с 400px под широкое окно */
             width: 100%;
             height: auto;
-            margin: 0 auto 22px;
+            margin: 0 auto 28px;
             display: block;
         }
 
         /* Заголовок раздела через Window.png */
         .section-title {
-            border: 8px solid transparent;
+            border: 10px solid transparent;
             border-image: url('Window.png') 8 fill stretch;
-            padding: 8px 18px;
-            margin: 24px 0 12px;
-            font-size: 16px;
+            padding: 12px 24px;
+            margin: 30px 0 14px;
+            font-size: 20px; /* Было 16px */
             color: #ffffff;
             text-transform: uppercase;
         }
 
-        /* Кнопки: Box2.png по умолчанию -> Box.png строго при нажатии (:active) */
+        /* Кнопки */
         .buttons-grid {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 12px;
-            margin: 14px 0;
+            gap: 16px;
+            margin: 16px 0;
         }
 
         .kube-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            min-width: 220px;
-            height: 46px;
-            padding: 0 20px;
+            min-width: 280px; /* Было 220px */
+            height: 56px;     /* Было 46px */
+            padding: 0 28px;
             background: url('Box2.png') no-repeat center center;
             background-size: 100% 100%;
             color: #ffffff;
             text-decoration: none;
-            font-size: 16px;
+            font-size: 20px;  /* Было 16px */
             cursor: pointer;
             user-select: none;
         }
@@ -123,27 +110,38 @@
         }
 
         .kube-btn.download-btn {
-            min-width: 280px;
-            height: 52px;
-            font-size: 18px;
+            min-width: 380px; /* Было 280px */
+            height: 68px;     /* Было 52px */
+            font-size: 24px;  /* Было 18px */
         }
 
         /* Блок текста через Window.png */
         .content-box {
-            border: 10px solid transparent;
+            border: 12px solid transparent;
             border-image: url('Window.png') 10 fill stretch;
-            padding: 16px 20px;
+            padding: 22px 28px;
             text-align: left;
-            font-size: 14px;
-            line-height: 1.6;
+            font-size: 18px;  /* Было 14px */
+            line-height: 1.7;
             color: #e5e5e5;
         }
 
-        @media (max-width: 520px) {
-            .kube-btn {
+        @media (max-width: 600px) {
+            .main-window {
+                padding: 20px 14px;
+            }
+            .kube-btn,
+            .kube-btn.download-btn {
                 width: 100%;
+                min-width: auto;
+                font-size: 16px;
+                height: 48px;
+            }
+            .content-box {
+                font-size: 15px;
             }
         }
+
     </style>
 </head>
 <body>
