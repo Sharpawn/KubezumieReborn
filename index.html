@@ -201,5 +201,15 @@
         </div>
     </div>
 
+    <audio id="bgMusic" src="MainMenu.mp3" loop preload="auto"></audio>
+
+    <script>
+        const bgMusic = document.getElementById('bgMusic');
+        const startMusic = () => bgMusic.play().then(() => document.removeEventListener('click', startMusic)).catch(() => {});
+        startMusic();
+        document.addEventListener('click', startMusic);
+    </script>
+
+    
 </body>
 </html>
