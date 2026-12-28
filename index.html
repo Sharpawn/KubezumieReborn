@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кубезумие 3D Reborn</title>
+    <link rel="icon" type="image/png" href="zombiAvatarka.png">
+    <style>
+        @font-face {
+            font-family: 'KubeFont';
+            src: url('iFlash502.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'KubeFont', monospace, sans-serif;
+            image-rendering: pixelated;
+            text-shadow: none !important;
+            box-shadow: none !important;
+        }
+
+        body {
+            background: #141414 url('bg.webp') no-repeat center center fixed;
+            background-size: cover;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px 15px;
+        }
+
+        /* Главное окно строго из Window.png */
+        .main-window {
+            width: 100%;
+            max-width: 820px;
+            border: 16px solid transparent;
+            border-image: url('Window.png') 16 fill stretch;
+            padding: 26px 24px;
+            text-align: center;
+        }
+
+        .header-logo {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 22px;
+            display: block;
+        }
+
+        /* Заголовок раздела через Window.png */
+        .section-title {
+            border: 8px solid transparent;
+            border-image: url('Window.png') 8 fill stretch;
+            padding: 8px 18px;
+            margin: 24px 0 12px;
+            font-size: 16px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        /* Кнопки: Box2.png по умолчанию -> Box.png строго при нажатии (:active) */
+        .buttons-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin: 14px 0;
+        }
+
+        .kube-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 220px;
+            height: 46px;
+            padding: 0 20px;
+            background: url('Box2.png') no-repeat center center;
+            background-size: 100% 100%;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .kube-btn:active {
+            background-image: url('Box.png');
+        }
+
+        .kube-btn.download-btn {
+            min-width: 280px;
+            height: 52px;
+            font-size: 18px;
+        }
+
+        /* Блок текста через Window.png */
+        .content-box {
+            border: 10px solid transparent;
+            border-image: url('Window.png') 10 fill stretch;
+            padding: 16px 20px;
+            text-align: left;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #e5e5e5;
+        }
+
+        @media (max-width: 520px) {
+            .kube-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-window">
+        <img src="logo.webp" alt="Кубезумие 3D Reborn" class="header-logo">
+
+        <!-- Главная кнопка скачивания -->
+        <div class="buttons-grid">
+            <a href="https://drive.google.com/uc?export=download&id=1fKVhkyB9DxH46pHaGUrGaBzXT0v-oRHr" target="_blank" class="kube-btn download-btn">
+                СКАЧАТЬ ДЕМО
+            </a>
+        </div>
+
+        <!-- Кнопки соцсетей -->
+        <div class="buttons-grid">
+            <a href="https://www.youtube.com/@SharpawnReal" target="_blank" class="kube-btn">YOUTUBE</a>
+            <a href="https://t.me/KubezumieReborn" target="_blank" class="kube-btn">TELEGRAM</a>
+        </div>
+
+        <!-- Раздел О проекте -->
+        <div class="section-title">О ПРОЕКТЕ</div>
+        <div class="content-box">
+            <p>
+                Кубезумие 3D Reborn — это фанатское воссоздание первой части браузерной игры "Кубезумие 3D".
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
