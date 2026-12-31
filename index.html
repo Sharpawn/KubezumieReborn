@@ -8,20 +8,12 @@
     <title>Кубезумие 3D Reborn — ремейк Кубезумие 1</title>
     <meta name="description" content="Скачать демо Кубезумие 3D Reborn (Кубезумие 1 Reborn). Фанатское воссоздание браузерной игры Кубезумие 3D.">
     <meta name="keywords" content="Кубезумие 3D Reborn, Кубезумие 1 Reborn, Кубезумие 3D скачать, ремейк Кубезумие 3D, Sharpawn">
-    <link rel="canonical" href="https://sharpawn.github.io/KubezumieReborn">
+    <link rel="canonical" href="https://sharpawn.github.io/KubezumieReborn/">
     
     <!-- Фавиконка -->
-<link rel="icon" type="image/png" sizes="512x512" href="https://sharpawn.github.io/KubezumieReborn/zombiAvatarka.png">
-<link rel="shortcut icon" type="image/png" href="zombiAvatarka.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://sharpawn.github.io/KubezumieReborn/zombiAvatarka.png">
+    <link rel="apple-touch-icon" href="https://sharpawn.github.io/KubezumieReborn/zombiAvatarka.png">
 
-    <!-- Превью для Telegram, ВК и Discord -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Кубезумие 3D Reborn">
-    <meta property="og:title" content="Кубезумие 3D Reborn">
-    <meta property="og:description" content="Фанатское воссоздание первой части браузерной игры «Кубезумие 3D».">
-    <meta property="og:url" content="https://sharpawn.github.io/KubezumieReborn/">
-    <meta property="og:image" content="https://sharpawn.github.io/KubezumieReborn/zombiAvatarka.png">
-    
     <!-- Имя сайта в поиске Google (вместо GitHub Pages documentation) -->
     <script type="application/ld+json">
     {
@@ -39,7 +31,7 @@
     <meta property="og:title" content="Кубезумие 3D Reborn">
     <meta property="og:description" content="Фанатское воссоздание первой части браузерной игры «Кубезумие 3D».">
     <meta property="og:url" content="https://sharpawn.github.io/KubezumieReborn/">
-    <meta property="og:image" content="https://sharpawn.github.io/KubezumieReborn/">
+    <meta property="og:image" content="https://sharpawn.github.io/KubezumieReborn/zombiAvatarka.png">
 
     <style>
         @font-face {
@@ -213,12 +205,11 @@
 
     <script>
         const bgMusic = document.getElementById('bgMusic');
-                bgMusic.volume = 0.25;
+        bgMusic.volume = 0.25;
         const startMusic = () => bgMusic.play().then(() => document.removeEventListener('click', startMusic)).catch(() => {});
         startMusic();
         document.addEventListener('click', startMusic);
     </script>
 
-    
 </body>
 </html>
